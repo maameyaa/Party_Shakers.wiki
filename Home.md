@@ -1,4 +1,5 @@
-Welcome to the Party_Shakers wiki!
+# Welcome to the Party_Shakers wiki!
+![Party Shakers](http://www.party-shakers.de/wp-content/uploads/2016/06/Logo-PS-2x.png)
 
 Creating an online platform that will enable users place party orders for their events.
 We provide all party supplies in the following categories:
